@@ -1,0 +1,431 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: file:///C:/Users/123/Downloads/ultimate_grade9_vocabulary_lesson%20(2).html
+Subject: Ultimate Grade 9 Vocabulary Lesson
+Date: Sat, 14 Mar 2026 01:48:17 +0200
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--QdxJmHj0KbkrgRjTRDmXS9Sl8R3nzZRWCqUMRIS06q----"
+
+
+------MultipartBoundary--QdxJmHj0KbkrgRjTRDmXS9Sl8R3nzZRWCqUMRIS06q----
+Content-Type: text/html
+Content-ID: <frame-A457F34ADBB6174C5FD4D5E03B2FF664@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/Users/123/Downloads/ultimate_grade9_vocabulary_lesson%20(2).html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-4e880eaa-a1f1-4e28-8521-9cad1260d365@mhtml.blink" />
+
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+<title>Ultimate Grade 9 Vocabulary Lesson</title>
+
+</head>
+<body>
+
+<div class=3D"startscreen" id=3D"startscreen">
+  <div class=3D"startcard">
+    <h1>Ultimate Vocabulary Lesson</h1>
+    <p>Grade 9 =E2=80=A2 40-minute interactive lesson</p>
+    <label><strong>Student name</strong></label>
+    <input id=3D"startName" type=3D"text" placeholder=3D"Write your name he=
+re">
+    <div class=3D"timerbox">
+      <div class=3D"badge">=E2=8F=B1 40 minutes</div>
+      <div class=3D"badge">=F0=9F=8E=AF Many activities</div>
+      <div class=3D"badge">=F0=9F=8F=86 Top score saved</div>
+    </div>
+    <button class=3D"btn3">Start lesson</button>
+  </div>
+</div>
+
+<header>
+  <h1>Ultimate Grade 9 Vocabulary Lesson</h1>
+  <p>Write your name, complete the activities, then see your final score an=
+d the top score.</p>
+</header>
+
+<div class=3D"container">
+  <div class=3D"topcard">
+    <label><strong>Student name</strong></label>
+    <input id=3D"student" type=3D"text" placeholder=3D"Write your name here=
+">
+    <div class=3D"timerbox">
+      <div class=3D"timer">=E2=8F=B1 Time left: <span id=3D"timer">40:00</s=
+pan></div>
+      <div class=3D"topscore">=F0=9F=8F=86 Top score: <span id=3D"topscore"=
+>0</span></div>
+    </div>
+    <div class=3D"progress"><div class=3D"bar" id=3D"bar"></div></div>
+    <div class=3D"scoreline">
+      <div class=3D"mini">Arabic meaning</div>
+      <div class=3D"mini">Sentence completion</div>
+      <div class=3D"mini">Unscramble</div>
+      <div class=3D"mini">Multiple choice</div>
+      <div class=3D"mini">Drag &amp; match 1</div>
+      <div class=3D"mini">Drag &amp; match 2</div>
+      <div class=3D"mini">Word search</div>
+      <div class=3D"mini">Gifted writing</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>1) Write Arabic Meaning</h2>
+    <p class=3D"note">Write the Arabic meaning for each word.</p>
+    <div class=3D"q"><label><strong>poet</strong> =E2=86=92 write the Arabi=
+c meaning</label><input id=3D"ar0" type=3D"text"></div>
+<div class=3D"q"><label><strong>exhibition</strong> =E2=86=92 write the Ara=
+bic meaning</label><input id=3D"ar1" type=3D"text"></div>
+<div class=3D"q"><label><strong>experiment</strong> =E2=86=92 write the Ara=
+bic meaning</label><input id=3D"ar2" type=3D"text"></div>
+<div class=3D"q"><label><strong>depressed</strong> =E2=86=92 write the Arab=
+ic meaning</label><input id=3D"ar3" type=3D"text"></div>
+<div class=3D"q"><label><strong>democracy</strong> =E2=86=92 write the Arab=
+ic meaning</label><input id=3D"ar4" type=3D"text"></div>
+<div class=3D"q"><label><strong>partner</strong> =E2=86=92 write the Arabic=
+ meaning</label><input id=3D"ar5" type=3D"text"></div>
+<div class=3D"q"><label><strong>festival</strong> =E2=86=92 write the Arabi=
+c meaning</label><input id=3D"ar6" type=3D"text"></div>
+<div class=3D"q"><label><strong>influence</strong> =E2=86=92 write the Arab=
+ic meaning</label><input id=3D"ar7" type=3D"text"></div>
+<div class=3D"q"><label><strong>recover</strong> =E2=86=92 write the Arabic=
+ meaning</label><input id=3D"ar8" type=3D"text"></div>
+<div class=3D"q"><label><strong>scientist</strong> =E2=86=92 write the Arab=
+ic meaning</label><input id=3D"ar9" type=3D"text"></div>
+<div class=3D"q"><label><strong>culture</strong> =E2=86=92 write the Arabic=
+ meaning</label><input id=3D"ar10" type=3D"text"></div>
+<div class=3D"q"><label><strong>violent</strong> =E2=86=92 write the Arabic=
+ meaning</label><input id=3D"ar11" type=3D"text"></div>
+<div class=3D"q"><label><strong>teamwork</strong> =E2=86=92 write the Arabi=
+c meaning</label><input id=3D"ar12" type=3D"text"></div>
+<div class=3D"q"><label><strong>innovation</strong> =E2=86=92 write the Ara=
+bic meaning</label><input id=3D"ar13" type=3D"text"></div>
+<div class=3D"q"><label><strong>artist</strong> =E2=86=92 write the Arabic =
+meaning</label><input id=3D"ar14" type=3D"text"></div>
+  </section>
+
+  <section>
+    <h2>2) Sentence Completion</h2>
+    <p class=3D"note">Complete each sentence with the correct vocabulary wo=
+rd.</p>
+    <div class=3D"q"><label>Scientists do an ______ in the laboratory.</lab=
+el><input id=3D"s0" type=3D"text"></div>
+<div class=3D"q"><label>A ______ writes poems.</label><input id=3D"s1" type=
+=3D"text"></div>
+<div class=3D"q"><label>My ______ helped me with the project.</label><input=
+ id=3D"s2" type=3D"text"></div>
+<div class=3D"q"><label>People vote in a ______.</label><input id=3D"s3" ty=
+pe=3D"text"></div>
+<div class=3D"q"><label>Teachers can ______ students in positive ways.</lab=
+el><input id=3D"s4" type=3D"text"></div>
+<div class=3D"q"><label>She will ______ soon after the illness.</label><inp=
+ut id=3D"s5" type=3D"text"></div>
+<div class=3D"q"><label>The city is preparing for a music ______.</label><i=
+nput id=3D"s6" type=3D"text"></div>
+<div class=3D"q"><label>The museum opened a new art ______.</label><input i=
+d=3D"s7" type=3D"text"></div>
+<div class=3D"q"><label>Good ______ helps students finish hard projects.</l=
+abel><input id=3D"s8" type=3D"text"></div>
+<div class=3D"q"><label>A new idea is called an ______.</label><input id=3D=
+"s9" type=3D"text"></div>
+  </section>
+
+  <section>
+    <h2>3) Unscramble Words</h2>
+    <p class=3D"note">Rearrange the letters to make the correct word.</p>
+    <div class=3D"q"><label>Unscramble: <span class=3D"scr">ETPO</span></la=
+bel><input id=3D"u0" type=3D"text"></div>
+<div class=3D"q"><label>Unscramble: <span class=3D"scr">TNIREEXPME</span></=
+label><input id=3D"u1" type=3D"text"></div>
+<div class=3D"q"><label>Unscramble: <span class=3D"scr">CRYDMOACE</span></l=
+abel><input id=3D"u2" type=3D"text"></div>
+<div class=3D"q"><label>Unscramble: <span class=3D"scr">RATPNER</span></lab=
+el><input id=3D"u3" type=3D"text"></div>
+<div class=3D"q"><label>Unscramble: <span class=3D"scr">UEFLNINCE</span></l=
+abel><input id=3D"u4" type=3D"text"></div>
+<div class=3D"q"><label>Unscramble: <span class=3D"scr">VROREEC</span></lab=
+el><input id=3D"u5" type=3D"text"></div>
+<div class=3D"q"><label>Unscramble: <span class=3D"scr">LASFVITE</span></la=
+bel><input id=3D"u6" type=3D"text"></div>
+<div class=3D"q"><label>Unscramble: <span class=3D"scr">HIBITNEXIO</span></=
+label><input id=3D"u7" type=3D"text"></div>
+<div class=3D"q"><label>Unscramble: <span class=3D"scr">WETMROKA</span></la=
+bel><input id=3D"u8" type=3D"text"></div>
+<div class=3D"q"><label>Unscramble: <span class=3D"scr">NINOTIVANO</span></=
+label><input id=3D"u9" type=3D"text"></div>
+  </section>
+
+  <section>
+    <h2>4) Multiple Choice</h2>
+    <div class=3D"q"><p><strong>A person who writes poems is a...</strong><=
+/p><label class=3D"choice"><input type=3D"radio" name=3D"m0" value=3D"0"> s=
+cientist</label><label class=3D"choice"><input type=3D"radio" name=3D"m0" v=
+alue=3D"1"> partner</label><label class=3D"choice"><input type=3D"radio" na=
+me=3D"m0" value=3D"2"> poet</label><label class=3D"choice"><input type=3D"r=
+adio" name=3D"m0" value=3D"3"> artist</label></div>
+<div class=3D"q"><p><strong>A place where art is shown is an...</strong></p=
+><label class=3D"choice"><input type=3D"radio" name=3D"m1" value=3D"0"> exh=
+ibition</label><label class=3D"choice"><input type=3D"radio" name=3D"m1" va=
+lue=3D"1"> festival</label><label class=3D"choice"><input type=3D"radio" na=
+me=3D"m1" value=3D"2"> culture</label><label class=3D"choice"><input type=
+=3D"radio" name=3D"m1" value=3D"3"> experiment</label></div>
+<div class=3D"q"><p><strong>Working together is called...</strong></p><labe=
+l class=3D"choice"><input type=3D"radio" name=3D"m2" value=3D"0"> innovatio=
+n</label><label class=3D"choice"><input type=3D"radio" name=3D"m2" value=3D=
+"1"> teamwork</label><label class=3D"choice"><input type=3D"radio" name=3D"=
+m2" value=3D"2"> culture</label><label class=3D"choice"><input type=3D"radi=
+o" name=3D"m2" value=3D"3"> violent</label></div>
+<div class=3D"q"><p><strong>A person who studies science is a...</strong></=
+p><label class=3D"choice"><input type=3D"radio" name=3D"m3" value=3D"0"> ar=
+tist</label><label class=3D"choice"><input type=3D"radio" name=3D"m3" value=
+=3D"1"> poet</label><label class=3D"choice"><input type=3D"radio" name=3D"m=
+3" value=3D"2"> scientist</label><label class=3D"choice"><input type=3D"rad=
+io" name=3D"m3" value=3D"3"> partner</label></div>
+<div class=3D"q"><p><strong>To become healthy again means...</strong></p><l=
+abel class=3D"choice"><input type=3D"radio" name=3D"m4" value=3D"0"> recove=
+r</label><label class=3D"choice"><input type=3D"radio" name=3D"m4" value=3D=
+"1"> influence</label><label class=3D"choice"><input type=3D"radio" name=3D=
+"m4" value=3D"2"> vote</label><label class=3D"choice"><input type=3D"radio"=
+ name=3D"m4" value=3D"3"> invent</label></div>
+<div class=3D"q"><p><strong>A person who creates art is an...</strong></p><=
+label class=3D"choice"><input type=3D"radio" name=3D"m5" value=3D"0"> artis=
+t</label><label class=3D"choice"><input type=3D"radio" name=3D"m5" value=3D=
+"1"> scientist</label><label class=3D"choice"><input type=3D"radio" name=3D=
+"m5" value=3D"2"> poet</label><label class=3D"choice"><input type=3D"radio"=
+ name=3D"m5" value=3D"3"> partner</label></div>
+<div class=3D"q"><p><strong>A system where people vote is...</strong></p><l=
+abel class=3D"choice"><input type=3D"radio" name=3D"m6" value=3D"0"> teamwo=
+rk</label><label class=3D"choice"><input type=3D"radio" name=3D"m6" value=
+=3D"1"> democracy</label><label class=3D"choice"><input type=3D"radio" name=
+=3D"m6" value=3D"2"> festival</label><label class=3D"choice"><input type=3D=
+"radio" name=3D"m6" value=3D"3"> violence</label></div>
+<div class=3D"q"><p><strong>Something very aggressive is...</strong></p><la=
+bel class=3D"choice"><input type=3D"radio" name=3D"m7" value=3D"0"> violent=
+</label><label class=3D"choice"><input type=3D"radio" name=3D"m7" value=3D"=
+1"> cultural</label><label class=3D"choice"><input type=3D"radio" name=3D"m=
+7" value=3D"2"> creative</label><label class=3D"choice"><input type=3D"radi=
+o" name=3D"m7" value=3D"3"> kind</label></div>
+  </section>
+
+  <section>
+    <h2>5) Drag and Match =E2=80=93 Set 1</h2>
+    <p class=3D"note">Drag each word to the correct definition.</p>
+    <div class=3D"grid2">
+      <div class=3D"matchbox"><h3>Words</h3><div class=3D"drag" draggable=
+=3D"true" data-w=3D"poet">poet</div>
+<div class=3D"drag" draggable=3D"true" data-w=3D"scientist">scientist</div>
+<div class=3D"drag" draggable=3D"true" data-w=3D"recover">recover</div>
+<div class=3D"drag" draggable=3D"true" data-w=3D"festival">festival</div>
+<div class=3D"drag" draggable=3D"true" data-w=3D"artist">artist</div></div>
+      <div class=3D"matchbox"><h3>Definitions</h3><div class=3D"drop" data-=
+a=3D"poet">A person who writes poems</div>
+<div class=3D"drop" data-a=3D"scientist">A person who studies science</div>
+<div class=3D"drop" data-a=3D"recover">To become healthy again</div>
+<div class=3D"drop" data-a=3D"festival">A big celebration event</div>
+<div class=3D"drop" data-a=3D"artist">A person who creates art</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>6) Drag and Match =E2=80=93 Set 2</h2>
+    <p class=3D"note">A second drag-and-drop challenge.</p>
+    <div class=3D"grid2">
+      <div class=3D"matchbox"><h3>Words</h3><div class=3D"drag" draggable=
+=3D"true" data-w=3D"democracy">democracy</div>
+<div class=3D"drag" draggable=3D"true" data-w=3D"teamwork">teamwork</div>
+<div class=3D"drag" draggable=3D"true" data-w=3D"influence">influence</div>
+<div class=3D"drag" draggable=3D"true" data-w=3D"innovation">innovation</di=
+v>
+<div class=3D"drag" draggable=3D"true" data-w=3D"culture">culture</div></di=
+v>
+      <div class=3D"matchbox"><h3>Definitions</h3><div class=3D"drop" data-=
+a=3D"democracy">A system where people vote</div>
+<div class=3D"drop" data-a=3D"teamwork">Working together</div>
+<div class=3D"drop" data-a=3D"influence">To affect people's thinking</div>
+<div class=3D"drop" data-a=3D"innovation">A new idea or invention</div>
+<div class=3D"drop" data-a=3D"culture">Traditions and way of life</div></di=
+v>
+    </div>
+  </section>
+
+  <section>
+    <h2>7) Word Search Puzzle</h2>
+    <p class=3D"note">Find these words in the grid: POET, ARTIST, SCIENCE, =
+TEAM, FESTIVAL, CULTURE</p>
+    <table class=3D"wordsearch"><tbody><tr><td>N</td><td>O</td><td>F</td><t=
+d>T</td><td>F</td><td>X</td><td>A</td><td>S</td><td>A</td><td>J</td><td>O</=
+td><td>B</td></tr><tr><td>W</td><td>K</td><td>C</td><td>M</td><td>A</td><td=
+>J</td><td>V</td><td>C</td><td>E</td><td>L</td><td>N</td><td>W</td></tr><tr=
+><td>W</td><td>A</td><td>R</td><td>T</td><td>I</td><td>S</td><td>T</td><td>=
+I</td><td>Y</td><td>I</td><td>Z</td><td>E</td></tr><tr><td>S</td><td>G</td>=
+<td>S</td><td>C</td><td>B</td><td>A</td><td>E</td><td>E</td><td>D</td><td>R=
+</td><td>O</td><td>J</td></tr><tr><td>V</td><td>F</td><td>B</td><td>U</td><=
+td>V</td><td>J</td><td>L</td><td>N</td><td>S</td><td>C</td><td>I</td><td>T<=
+/td></tr><tr><td>V</td><td>C</td><td>R</td><td>L</td><td>Z</td><td>T</td><t=
+d>B</td><td>C</td><td>Y</td><td>M</td><td>E</td><td>D</td></tr><tr><td>G</t=
+d><td>R</td><td>K</td><td>T</td><td>H</td><td>D</td><td>J</td><td>E</td><td=
+>T</td><td>O</td><td>Q</td><td>T</td></tr><tr><td>D</td><td>U</td><td>R</td=
+><td>U</td><td>S</td><td>E</td><td>A</td><td>O</td><td>P</td><td>A</td><td>=
+A</td><td>X</td></tr><tr><td>F</td><td>P</td><td>R</td><td>R</td><td>S</td>=
+<td>O</td><td>Z</td><td>D</td><td>T</td><td>S</td><td>S</td><td>Z</td></tr>=
+<tr><td>W</td><td>L</td><td>N</td><td>E</td><td>E</td><td>J</td><td>W</td><=
+td>O</td><td>F</td><td>E</td><td>Z</td><td>E</td></tr><tr><td>V</td><td>A</=
+td><td>J</td><td>F</td><td>K</td><td>R</td><td>K</td><td>Z</td><td>A</td><t=
+d>F</td><td>A</td><td>U</td></tr><tr><td>X</td><td>D</td><td>F</td><td>E</t=
+d><td>S</td><td>T</td><td>I</td><td>V</td><td>A</td><td>L</td><td>H</td><td=
+>M</td></tr></tbody></table>
+    <div class=3D"q">
+      <label><strong>Type the words you found</strong> (separate them with =
+commas)</label>
+      <input id=3D"wsfound" type=3D"text" placeholder=3D"Example: POET, ART=
+IST, TEAM">
+    </div>
+  </section>
+
+  <section>
+    <h2>8) Gifted Writing Challenge</h2>
+    <p class=3D"note">Write short answers in English. Each completed answer=
+ earns points.</p>
+    <div class=3D"q"><p><strong>1) Why do scientists repeat experiments?</s=
+trong></p><textarea id=3D"g0" rows=3D"3" placeholder=3D"Write your answer h=
+ere"></textarea></div>
+<div class=3D"q"><p><strong>2) How can culture influence festivals?</strong=
+></p><textarea id=3D"g1" rows=3D"3" placeholder=3D"Write your answer here">=
+</textarea></div>
+<div class=3D"q"><p><strong>3) Why is teamwork important in school projects=
+?</strong></p><textarea id=3D"g2" rows=3D"3" placeholder=3D"Write your answ=
+er here"></textarea></div>
+  </section>
+
+  <section>
+    <button class=3D"btn3">Finish Lesson</button>
+    <button class=3D"btn2">Reset drag activities</button>
+    <div id=3D"result" class=3D"result">Your final result will appear here.=
+</div>
+  </section>
+</div>
+
+
+
+
+</body></html>
+------MultipartBoundary--QdxJmHj0KbkrgRjTRDmXS9Sl8R3nzZRWCqUMRIS06q----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-4e880eaa-a1f1-4e28-8521-9cad1260d365@mhtml.blink
+
+@charset "utf-8";
+
+:root { --bg: #eef2ff; --card: #ffffff; --ink: #1f2937; --primary: #4f46e5;=
+ --accent: #06b6d4; --good: #16a34a; --bad: #dc2626; --line: #dbe4ff; --gol=
+d: #f59e0b; --muted: #6b7280; }
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; font-family: Arial, Helvetica, sans-serif; color: var(-=
+-ink); background: linear-gradient(rgb(238, 242, 255), rgb(248, 250, 252));=
+ }
+
+header { background: linear-gradient(135deg,var(--primary),var(--accent)); =
+color: rgb(255, 255, 255); text-align: center; padding: 34px 18px; }
+
+header h1 { margin: 0px; font-size: 2rem; }
+
+header p { margin: 10px 0px 0px; }
+
+.container { max-width: 1150px; margin: 0px auto; padding: 24px 16px 60px; =
+}
+
+.topcard, section { background: var(--card); border-radius: 18px; padding: =
+20px; margin-bottom: 20px; box-shadow: rgba(0, 0, 0, 0.07) 0px 8px 24px; }
+
+h2 { color: var(--primary); margin-top: 0px; }
+
+.q { border: 1px solid var(--line); border-radius: 14px; padding: 14px; mar=
+gin: 12px 0px; background: rgb(252, 252, 255); }
+
+input[type=3D"text"], textarea { width: 100%; padding: 10px 12px; border-ra=
+dius: 10px; border: 1px solid rgb(203, 213, 225); margin-top: 8px; font-siz=
+e: 1rem; font-family: Arial, Helvetica, sans-serif; }
+
+.choice { display: block; margin: 8px 0px; padding: 10px; background: rgb(2=
+48, 250, 252); border-radius: 10px; border: 1px solid rgb(229, 231, 235); }
+
+button { border: none; border-radius: 12px; padding: 11px 16px; cursor: poi=
+nter; font-weight: 700; margin: 6px 8px 6px 0px; }
+
+.btn2 { background: rgb(229, 231, 235); color: rgb(17, 24, 39); }
+
+.btn3 { background: var(--gold); color: rgb(255, 255, 255); }
+
+.result { margin-top: 18px; font-size: 1.15rem; font-weight: 800; padding: =
+14px; border-radius: 14px; background: rgb(248, 250, 252); }
+
+.scr { font-weight: 800; color: var(--primary); letter-spacing: 1px; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.matchbox { border: 1px solid var(--line); border-radius: 16px; padding: 14=
+px; min-height: 260px; background: rgb(252, 252, 255); }
+
+.drag { background: rgb(238, 242, 255); border: 1px solid rgb(199, 210, 254=
+); border-radius: 10px; padding: 10px; margin: 8px 0px; font-weight: 700; c=
+ursor: grab; }
+
+.drop { background: rgb(255, 255, 255); border: 2px dashed rgb(203, 213, 22=
+5); border-radius: 12px; padding: 12px; margin: 10px 0px; min-height: 54px;=
+ }
+
+.correct { border-color: var(--good); background: rgb(240, 253, 244); }
+
+.wrong { border-color: var(--bad); background: rgb(254, 242, 242); }
+
+.scoreline { display: grid; grid-template-columns: repeat(auto-fit, minmax(=
+160px, 1fr)); gap: 10px; margin-top: 14px; }
+
+.mini { padding: 12px; border-radius: 12px; background: rgb(248, 250, 252);=
+ border: 1px solid rgb(229, 231, 235); font-weight: 700; }
+
+.timerbox { display: flex; gap: 12px; align-items: center; flex-wrap: wrap;=
+ margin-top: 14px; }
+
+.timer { font-size: 1.3rem; font-weight: 800; color: var(--primary); }
+
+.progress { width: 100%; height: 18px; background: rgb(229, 231, 235); bord=
+er-radius: 999px; overflow: hidden; margin-top: 12px; }
+
+.bar { width: 0%; height: 100%; background: linear-gradient(90deg, rgb(34, =
+197, 94), rgb(16, 185, 129)); transition: width 0.35s; }
+
+.wordsearch { border-collapse: collapse; margin-top: 12px; }
+
+.wordsearch td { width: 30px; height: 30px; border: 1px solid rgb(148, 163,=
+ 184); text-align: center; font-weight: 700; background: rgb(255, 255, 255)=
+; }
+
+.badge { display: inline-block; background: rgb(238, 242, 255); color: var(=
+--primary); padding: 6px 10px; border-radius: 999px; font-weight: 700; marg=
+in: 4px 8px 4px 0px; }
+
+.note { color: var(--muted); }
+
+.startscreen { position: fixed; inset: 0px; background: linear-gradient(135=
+deg, rgba(79, 70, 229, 0.96), rgba(6, 182, 212, 0.92)); display: flex; alig=
+n-items: center; justify-content: center; z-index: 1000; color: rgb(255, 25=
+5, 255); }
+
+.startcard { background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(=
+255, 255, 255, 0.25); padding: 28px; border-radius: 20px; width: min(90vw, =
+520px); backdrop-filter: blur(10px); }
+
+.startcard input { background: rgb(255, 255, 255); color: rgb(17, 24, 39); =
+}
+
+.topscore { font-size: 1.05rem; font-weight: 800; color: rgb(180, 83, 9); }
+
+@media (max-width: 800px) {
+  .grid2 { grid-template-columns: 1fr; }
+}
+------MultipartBoundary--QdxJmHj0KbkrgRjTRDmXS9Sl8R3nzZRWCqUMRIS06q------
